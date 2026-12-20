@@ -3,12 +3,16 @@
 A MERN-stack web app for small engineering teams to log deployments, track incidents through their lifecycle, and see how reliable their services are at a glance.
 
 > **Live demo:** https://pulseops-livid.vercel.app/
-> (frontend; API: https://pulseops-k2qx.onrender.com/api; demo login `demo@pulseops.dev` / `demo12345`)
 >
-> **Deployment guide:** [DEPLOYMENT.md](DEPLOYMENT.md) 
-> **Demo video:** https://youtube.com/watch?v=Frn3plFkK1c&feature=shared
+> **API:** https://pulseops-k2qx.onrender.com/api
+>
+> **Demo login:** `demo@pulseops.dev` / `demo12345`
+>
+> **Deployment guide:** [DEPLOYMENT.md](DEPLOYMENT.md)
+>
+> **Demo video:** https://youtube.com/watch?v=Frn3plFkK1c
+>
 > **Author:** Bharath Kumar Yara
-
 ---
 
 ## 1. Problem
