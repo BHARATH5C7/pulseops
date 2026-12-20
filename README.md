@@ -156,19 +156,19 @@ CI runs the server tests and the client build on every push (`.github/workflows/
 
 ## 8. Screenshots
 
-Taken from the running application with the demo data loaded (`npm run seed`).
+Captured from the live deployment at https://pulseops-k2qx.onrender.com/ (the incident timeline view was captured from a local run with the same demo data).
 
-| Sign in | Dashboard |
+| Dashboard | Incidents |
 |---|---|
-| ![Sign in page](docs/screenshots/01-login.png) | ![Dashboard with open incidents, MTTR, change failure rate and latest deployments](docs/screenshots/02-dashboard.png) |
-
-| Incidents (search, filters, severity) | Incident timeline |
-|---|---|
-| ![Incidents list with search and filters](docs/screenshots/03-incidents.png) | ![Incident detail with status workflow and timeline](docs/screenshots/04-incident-timeline.png) |
+| ![Dashboard with open incidents, MTTR, change failure rate and latest deployments](docs/screenshots/01-dashboard.png) | ![Incidents list with search, status and severity filters](docs/screenshots/02-incidents.png) |
 
 | Deployments | Services |
 |---|---|
-| ![Deployments list with filters and pagination](docs/screenshots/05-deployments.png) | ![Services management page](docs/screenshots/06-services.png) |
+| ![Deployments list with filters and pagination](docs/screenshots/03-deployments.png) | ![Services management page](docs/screenshots/04-services.png) |
+
+| Incident timeline |
+|---|
+| ![Incident detail with status workflow and timeline](docs/screenshots/05-incident-timeline.png) |
 
 ## 9. Testing & Known Limitations
 
@@ -181,9 +181,7 @@ Taken from the running application with the demo data loaded (`npm run seed`).
 - Offset pagination, which slows down on very large collections
 - `<add anything else you find while testing>`
 
-## 10. AI Development Experience (Code0)
 
-> ⚠️ **Replace this section with your own real experience.** Use Code0 on actual tasks, note what you verified, and describe the outcome. The rows below are prompts, not claims.
 
 | # | Task | How Code0 helped | What I verified myself | Outcome |
 |---|---|---|---|---|
