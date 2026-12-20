@@ -2,7 +2,7 @@
 
 A MERN-stack web app for small engineering teams to log deployments, track incidents through their lifecycle, and see how reliable their services are at a glance.
 
-> **Live demo:** `<add your Render URL>`  (deployment steps: [DEPLOYMENT.md](DEPLOYMENT.md))  
+> **Live demo:** `https://pulseops-k2qx.onrender.com`  (deployment steps: [DEPLOYMENT.md](DEPLOYMENT.md))  
 > **Demo video:** `<add link>`  
 > **Author:** Bharath Kumar Yara
 
