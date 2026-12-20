@@ -2,7 +2,8 @@
 
 A MERN-stack web app for small engineering teams to log deployments, track incidents through their lifecycle, and see how reliable their services are at a glance.
 
-> **Live demo:** `https://pulseops-k2qx.onrender.com`  (deployment steps: [DEPLOYMENT.md](DEPLOYMENT.md))  
+> **Live demo:** https://pulseops-k2qx.onrender.com/  (free tier: the first load after a pause can take about a minute; demo login `demo@pulseops.dev` / `demo12345`)  
+> **Deployment guide:** [DEPLOYMENT.md](DEPLOYMENT.md)  
 > **Demo video:** `<add link>`  
 > **Author:** Bharath Kumar Yara
 
@@ -64,7 +65,7 @@ pulseops/
 │   │   ├── utils/          # incidentWorkflow, metrics, AppError, asyncHandler
 │   │   └── validators/     # Zod schemas
 │   └── tests/              # unit/ and api.test.js
-├── docs/WALKTHROUGH.md
+├── docs/                   # WALKTHROUGH.md and screenshots/
 ├── DEPLOYMENT.md           # free hosting guide
 ├── Dockerfile              # single-container production image
 ├── render.yaml             # Render Blueprint
@@ -155,9 +156,19 @@ CI runs the server tests and the client build on every push (`.github/workflows/
 
 ## 8. Screenshots
 
-| Dashboard | Incident timeline |
+Taken from the running application with the demo data loaded (`npm run seed`).
+
+| Sign in | Dashboard |
 |---|---|
-| `<add screenshot>` | `<add screenshot>` |
+| ![Sign in page](docs/screenshots/01-login.png) | ![Dashboard with open incidents, MTTR, change failure rate and latest deployments](docs/screenshots/02-dashboard.png) |
+
+| Incidents (search, filters, severity) | Incident timeline |
+|---|---|
+| ![Incidents list with search and filters](docs/screenshots/03-incidents.png) | ![Incident detail with status workflow and timeline](docs/screenshots/04-incident-timeline.png) |
+
+| Deployments | Services |
+|---|---|
+| ![Deployments list with filters and pagination](docs/screenshots/05-deployments.png) | ![Services management page](docs/screenshots/06-services.png) |
 
 ## 9. Testing & Known Limitations
 
