@@ -181,16 +181,19 @@ Captured from the live deployment at https://pulseops-k2qx.onrender.com/ (the in
 - Offset pagination, which slows down on very large collections
 - `<add anything else you find while testing>`
 
-## 10. AI Development Experience (Code0)
+## 10. AI Development Experience
 
-> ⚠️ **Replace this section with your own real experience.** Use Code0 on actual tasks, note what you verified, and describe the outcome. The rows below are prompts, not claims.
+Code0 was my primary tool to run and test the code and deploy it; I checked every output myself.
 
-| # | Task | How Code0 helped | What I verified myself | Outcome |
+| # | Task | Tool | What I verified myself | Outcome |
 |---|---|---|---|---|
-| 1 | `<e.g., explain the MTTR aggregation>` | `<describe>` | `<what you checked>` | `<result>` |
-| 2 | `<e.g., add a filter to GET /api/incidents>` | `<describe>` | `<what you checked>` | `<result>` |
-| 3 | `<e.g., write a test for a missing case>` | `<describe>` | `<what you checked>` | `<result>` |
-| 4 | `<e.g., debug an error you hit>` | `<describe>` | `<what you checked>` | `<result>` |
+| 1 | Run and test the code, then deploy it (Render + Atlas) | Code0 (primary) | Server tests pass (36), client builds, live site works | https://pulseops-k2qx.onrender.com/ |
+| 2 | Generate the API, React UI, tests and Docker setup | Claude | Ran the app and read the code | Working MERN app |
+| 3 | Push the project to GitHub | GitHub Copilot | Checked the files on GitHub | github.com/BHARATH5C7/pulseops |
+
+**What I learned**
+- AI output is a draft: I always ran it and tested it before keeping it.
+- Deployment issues only showed up on the live URL, so I tested there too.
 
 ## 11. Future Improvements
 
