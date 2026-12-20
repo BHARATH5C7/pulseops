@@ -2,7 +2,8 @@
 
 A MERN-stack web app for small engineering teams to log deployments, track incidents through their lifecycle, and see how reliable their services are at a glance.
 
-> **Live demo:** https://pulseops-k2qx.onrender.com/  (free tier: the first load after a pause can take about a minute; demo login `demo@pulseops.dev` / `demo12345`)  
+> **Live demo:** https://pulseops-livid.vercel.app/ (frontend; API: https://pulseops-k2qx.onrender.com/api; demo login `demo@pulseops.dev` / `demo12345`)
+>
 > **Deployment guide:** [DEPLOYMENT.md](DEPLOYMENT.md)  
 > **Demo video:** `<add link>`  
 > **Author:** Bharath Kumar Yara
@@ -35,7 +36,7 @@ Small teams often track deployments in chat threads and incidents in spreadsheet
 | Validation | Zod |
 | Testing | Jest, Supertest, MongoDB Memory Server |
 | DevOps | Docker, Docker Compose, GitHub Actions |
-| Hosting (free tier) | Render (app), MongoDB Atlas (database) |
+| Hosting (free tier) | Vercel (frontend), Render (API), MongoDB Atlas (database) |
 | AI tooling | Code0 (VS Code extension) |
 
 ## 4. Architecture
@@ -106,7 +107,7 @@ Errors always look like `{ "message": "...", "details": [{ "field": "...", "mess
 **Prerequisites:** Node.js 18+ and a MongoDB instance (local or Atlas), or Docker.
 
 ```bash
-git clone https://github.com/<your-username>/pulseops.git
+git clone https://github.com/BHARATH5C7/pulseops.git
 cd pulseops
 
 # Backend
@@ -150,7 +151,7 @@ npm test              # unit + API integration tests (downloads an in-memory Mon
 npm run test:unit     # unit tests only, no database needed
 ```
 
-**Option C: deploy online for free** (MongoDB Atlas + Render): follow [DEPLOYMENT.md](DEPLOYMENT.md).
+**Option C: deploy online for free** (MongoDB Atlas + Render, optionally with the frontend on Vercel): follow [DEPLOYMENT.md](DEPLOYMENT.md).
 
 CI runs the server tests and the client build on every push (`.github/workflows/ci.yml`).
 
@@ -183,13 +184,14 @@ Captured from the live deployment at https://pulseops-k2qx.onrender.com/ (the in
 
 ## 10. AI Development Experience
 
-Code0 was my primary tool to run and test the code and deploy it; I checked every output myself.
+Code0 was my primary tool for running, testing and deploying the application. I checked the results myself. Claude helped generate the API, React UI, tests and Docker setup; GitHub Copilot helped publish the project to GitHub.
 
-| # | Task | Tool | What I verified myself | Outcome |
-|---|---|---|---|---|
-| 1 | Run and test the code, then deploy it (Render + Atlas) | Code0 (primary) | Server tests pass (36), client builds, live site works | https://pulseops-k2qx.onrender.com/ |
-| 2 | Generate the API, React UI, tests and Docker setup | Claude | Ran the app and read the code | Working MERN app |
-| 3 | Push the project to GitHub | GitHub Copilot | Checked the files on GitHub | github.com/BHARATH5C7/pulseops |
+| # | Task completed with Code0 | What I verified myself | Outcome |
+|---|---|---|---|
+| 1 | Run the server test suite | Reviewed the test results | All 36 server tests pass |
+| 2 | Build the React client for production | Checked the build output | Production client build succeeds |
+| 3 | Run the app with demo data and check its main flows | Signed in with the demo account and checked the dashboard and deployment data | API-backed dashboard loads |
+| 4 | Deploy the app and check the live service | Checked the API health endpoint and opened the live site | App is live at https://pulseops-livid.vercel.app/ with its API on Render |
 
 **What I learned**
 - AI output is a draft: I always ran it and tested it before keeping it.
