@@ -1,0 +1,16 @@
+# Optional: pings the free Render service so it sleeps less often.
+# Enable by adding a repository variable APP_URL (Settings > Secrets and variables > Actions > Variables),
+# e.g. https://pulseops.onrender.com
+name: Keep alive
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    if: ${{ vars.APP_URL != '' }}
+    steps:
+      - run: curl -fsS --max-time 60 "${{ vars.APP_URL }}/api/health" || true

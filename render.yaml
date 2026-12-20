@@ -1,0 +1,19 @@
+# Render Blueprint: one free web service running the whole app (client + API).
+# MONGO_URI is entered once in the Render dashboard (it comes from MongoDB Atlas).
+services:
+  - type: web
+    name: pulseops
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SEED_DEMO_DATA
+        value: "true"
